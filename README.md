@@ -14,7 +14,7 @@ I'm working towards a **SOC Analyst** role and getting into **bug bounty hunting
 ## What I'm doing now
 
 - 🐧 Learning Linux through [OverTheWire walkthroughs](https://github.com/Jagriti-root/overthewire-walkthroughs)
-- 🚩 Working through [CyLab Terminal Foundations](https://github.com/Jagriti-root/cylab-notes)
+- 🚩 Working through [CyLab Terminal Foundations](https://github.com/Jagriti-root/cylab-walkthroughs)
 - 🌐 Studying networking basics
 
 ## How I learn

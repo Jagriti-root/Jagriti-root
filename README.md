@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Jagriti 👋
 
-<!--
-**Jagriti-root/Jagriti-root** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```
+jagriti@root:~$ whoami
+> BCA student | cybersecurity learner
+```
 
-Here are some ideas to get you started:
+I'm a BCA student at DAV College, Chandigarh, graduating in 2027. I'm learning cybersecurity by doing it, and writing down what I learn, including where I get stuck.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Where I'm headed
+
+I'm working towards a **SOC Analyst** role and getting into **bug bounty hunting**.
+
+## What I'm doing now
+
+- 🐧 Learning Linux through [OverTheWire walkthroughs](https://github.com/Jagriti-root/overthewire-walkthroughs)
+- 🚩 Working through [CyLab Terminal Foundations](https://github.com/Jagriti-root/cylab-notes)
+- 🌐 Studying networking basics
+
+## How I learn
+
+Try first, look things up when stuck, then explain it in my own words.
